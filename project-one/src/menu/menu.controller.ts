@@ -5,13 +5,13 @@ import { MenuService } from './menu.service.js';
 export class MenuController {
   constructor(private readonly menuService: MenuService) {}
 
-  // เข้า http://localhost:3000/menu เพื่อดูเมนูทั้งหมด
+  // เข้า http://localhost:3000/menu ดูเมนูทั้งหมด
   @Get()
   findAll() {
     return this.menuService.findAll();
   }
 
-  // เข้า http://localhost:3000/menu/random เพื่อสุ่มเมนู
+  // เข้า http://localhost:3000/menu/random สุ่มเมนู
   @Get('random')
   getRandom() {
     return this.menuService.getRandomMenu();
