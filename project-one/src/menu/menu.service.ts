@@ -2,7 +2,6 @@ import { Injectable } from '@nestjs/common';
 
 @Injectable()
 export class MenuService {
-  // ฐานข้อมูลเมนูโปรดหน้ามอ
   private menus = [
     { name: 'กะเพราหมูกรอบไข่ดาวไม่สุก', shop: 'ร้านป้าแดงตามสั่ง', price: 60 },
     { name: 'มาม่าผัดขี้เมาไก่', shop: 'ร้านป้าแดงตามสั่ง', price: 55 },
