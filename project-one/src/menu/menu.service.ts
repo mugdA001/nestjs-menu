@@ -11,7 +11,7 @@ export class MenuService {
     { name: 'ข้าวหมูทอดกระเทียม', shop: 'ร้านลุงหนวด', price: 50 },
   ];
 
-  // 1. ดูรายการเมนูทั้งหมด (เรียงร้านเดียวกันให้อยู่ติดกันอัตโนมัติ)
+  // 1. ดูรายการเมนูทั้งหมด 
   findAll() {
     const sortedMenus = [...this.menus].sort((a, b) =>
       a.shop.localeCompare(b.shop, 'th'),
